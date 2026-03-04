@@ -1,6 +1,6 @@
 ### What is this?
 
-Lets you play the modded Transport Fever 2 campaign [Investors & Adventurers](https://steamcommunity.com/sharedfiles/filedetails/?id=2457092702) without Steam.
+Lets you play the modded Transport Fever 2 campaign [Investors & Adventurers by Mats](https://steamcommunity.com/sharedfiles/filedetails/?id=2457092702) without Steam.
 
 This is a work in progress. If you're just here for the `.sav.lua` files, you can find them in the `save` folder.
 
@@ -9,7 +9,8 @@ If you encounter any difficulties, feel free to open an issue here, or find me o
 #### Required Steps
 
 1. Download the `.sav.lua` files and place them in your [save folder](https://wiki.transportfever2.com/doku.php?id=gamemanual:gamefilelocations#overview).
-1. If you haven't done so already, download the campaign base mod and 8 missions following the steps earlier in this readme.
+1. Download the [base campaign mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2457092702) and at least the [first mission](https://steamcommunity.com/workshop/filedetails/?id=2457077380) using [Steam Workshop Downloader](https://steamworkshopdownloader.io/).
+   * [Link to collection with all mods](https://steamcommunity.com/workshop/filedetails/?id=2458157300)
 1. Copy all the `.sav` files from `mods\2457092702_1\res\campaign\middle_of_nowhere\` and then `01` through `08` to your save folder.
    * In `middle_of_nowhere` search for `*.sav` to list them all together.
 1. Launch the game.
@@ -29,7 +30,7 @@ If I can be bothered, I will make a script to automate as much of this as possib
 
 If you haven't seen it already, to demonstrate the issue I invite you to try:
 
-1. If you're already on Steam, and you're here because you're curious, make sure to unsubscribe from this campaign on the Steam Workshop (backup the files first if you want, and you can use them for the next step).
+1. If you're already on Steam, and you're here because you're curious, make sure to unsubscribe from this campaign on the Steam Workshop (backup the files first if you want, and you can use them for the next steps).
 1. Download the [base campaign mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2457092702) and at least the [first mission](https://steamcommunity.com/workshop/filedetails/?id=2457077380) using [Steam Workshop Downloader](https://steamworkshopdownloader.io/).
    * [Link to collection with all mods](https://steamcommunity.com/workshop/filedetails/?id=2458157300)
 1. Put them in your user mods folder.
@@ -71,7 +72,7 @@ If you are on Steam and would like to generate these yourself, follow these step
 1. Subscribe to [the entire campaign](https://steamcommunity.com/workshop/filedetails/?id=2458157300) on Steam.
 1. Launch the game.
 1. From the campaign menu, start the first mission.
-1. Skip the cutscene with `Esc` and immediately save the game, using the internal name from the table below.
+1. Skip the cutscene with `Esc` and immediately save the game, using the internal name from the table below:
 
     Mission #|Mission name| Internal name
     ---------|------------|----------
@@ -83,6 +84,8 @@ If you are on Steam and would like to generate these yourself, follow these step
     6|Mighty Mississippi|`Mississippi`
     7|Farmers' Republic|`Transvaal`
     8|The Great Air Race|`VickersVimy`
+
+    * Pausing/saving *immediately* is not critical, but helps preserve the starting point from the original. Again, not critical for the mission to function.
 
 1. Exit to the menu and repeat for each mission.
 1. Find the `.sav.lua` files in your save folder, which on Steam is by default `C:\Program Files (x86)\Steam\userdata\<user-id>\1066780\local\save`.
